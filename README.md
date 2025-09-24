@@ -1,5 +1,31 @@
 # Jarurat Care - Patient Records Dashboard
 
+## 🚀 Submission Guidelines
+- Share GitHub repository link with README.md (setup instructions + screenshots).
+- GitHub: [https://github.com/Harsh10er/Jarurat_Care](https://github.com/Harsh10er/Jarurat_Care)
+- Netlify: [https://jarurat-care-harsh.netlify.app/](https://jarurat-care-harsh.netlify.app/)
+
+## 🚀 Setup Instructions
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Harsh10er/Jarurat_Care.git
+   cd Jarurat_Care
+   ```
+2. **Install dependencies**
+   ```bash
+   npm install
+   ```
+3. **Run the development server**
+   ```bash
+   npm run dev
+   ```
+   The app will be available at [http://localhost:3000](http://localhost:3000).
+4. **Live Demo**
+   - Netlify: [https://jarurat-care-harsh.netlify.app/](https://jarurat-care-harsh.netlify.app/)
+
+## 📸 Screenshots
+_Add screenshots of your app here (Home, Patient List, Add Patient Modal, etc.)_
+
 Jarurat Care is a modern web application built with **React** and **TypeScript** for managing patient records efficiently. This dashboard provides an intuitive interface for healthcare professionals to add, view, and manage patient information securely and seamlessly.
 
 ## Features
