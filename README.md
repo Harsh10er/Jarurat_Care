@@ -64,6 +64,10 @@ Jarurat Care is a modern web application built with **React** and **TypeScript**
 - `data/` - Mock patient data
 - `types.ts` - TypeScript type definitions
 
+## 📸 Project Screenshots
+
+Screenshots of this project are included in the repository under the "Screenshots Project" folder.
+
 ## Contributing
 
 Feel free to fork the repository and submit pull requests for new features, bug fixes, or improvements!
