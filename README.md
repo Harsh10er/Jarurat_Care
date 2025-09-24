@@ -23,8 +23,6 @@
 4. **Live Demo**
    - Netlify: [https://jarurat-care-harsh.netlify.app/](https://jarurat-care-harsh.netlify.app/)
 
-## 📸 Screenshots
-_Add screenshots of your app here (Home, Patient List, Add Patient Modal, etc.)_
 
 Jarurat Care is a modern web application built with **React** and **TypeScript** for managing patient records efficiently. This dashboard provides an intuitive interface for healthcare professionals to add, view, and manage patient information securely and seamlessly.
 
