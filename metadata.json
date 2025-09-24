@@ -1,0 +1,5 @@
+{
+  "name": "Jarurat Care - Patient Records Dashboard",
+  "description": "A responsive patient records dashboard application built with React and Tailwind CSS. It allows users to view, search, and manage patient information in a clean, professional interface inspired by the NHS design system.",
+  "requestFramePermissions": []
+}
